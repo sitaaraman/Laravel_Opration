@@ -7,7 +7,7 @@ use App\Models\Usermodel;
 
 class LoginController extends Controller
 {
-    public function login()
+    public function loginPage()
     {
         return view('crudbladefiles.login');
     }
@@ -45,7 +45,7 @@ class LoginController extends Controller
 
     public function logout(Request $request)
     {
-        auth()->logout();
+        // auth()->logout();
         $request->session()->invalidate();
         return redirect()->route('user.login');
     }

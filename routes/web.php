@@ -28,7 +28,7 @@ Route::get('/edit/{slug}', [UserController::class, 'edit'])->name('user.edit');
 Route::post('/update/{slug}', [UserController::class, 'update'])->name('user.update');
 Route::get('/delete/{slug}', [UserController::class, 'destroy'])->name('user.delete');
 
-Route::get('/login', [LoginController::class, 'login'])->name('user.login')->middleware(loginAuth::class);
+Route::get('/login', [LoginController::class, 'loginPage'])->name('user.login')->middleware(loginAuth::class);
 Route::post('/login/logincheck', [LoginController::class, 'loginCheck'])->name('user.logincheck');
 Route::get('/login/forgotpassword', [LoginController::class, 'forgot'])->name('user.forgot');
 Route::post('/login/forgotpassword/password', [LoginController::class, 'newPassword'])->name('user.newpassword');
